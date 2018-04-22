@@ -22,4 +22,4 @@
 
 NOTE :: Implement this by using fragments, also use recycler view for listing user cards and messages, also latest messages will come at bottom always
 
-See the attached video for proper flown http://git.finoit.com/Android/Android-Training/blob/master/student_employee_fragment.mp4
+See the attached video for proper flown https://github.com/Satender1695/Android-Training/master/student_employee_fragment.mp4

@@ -1,7 +1,7 @@
 # Start a activity
 
-*  [Activity overview] (https://developer.android.com/guide/components/activities/intro-activities.html)
-*  [Activity lifecycle] (https://developer.android.com/guide/components/activities/activity-lifecycle.html)
+*  [Activity overview](https://developer.android.com/guide/components/activities/intro-activities.html)
+*  [Activity lifecycle](https://developer.android.com/guide/components/activities/activity-lifecycle.html)
 
 ## How activity is started
 *  Intent & Intent Filters

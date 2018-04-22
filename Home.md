@@ -23,7 +23,7 @@
 *  [Views](https://github.com/Satender1695/Android-Training/wiki/views)
 *  [Drawables](https://github.com/Satender1695/Android-Training/wiki/drawables)
 *  [Assignments](https://github.com/Satender1695/Android-Training/wiki/UI-assignments)
-*  [Adapter Views](`https://github.com/Satender1695/Android-Training/wiki/adapter-views)
+*  [Adapter Views](https://github.com/Satender1695/Android-Training/wiki/adapter-views)
 *  [Toasts](https://developer.android.com/guide/topics/ui/notifiers/toasts.html)
 *  [Snackbar](https://developer.android.com/training/snackbar/showing.html)
 

@@ -23,21 +23,21 @@
 *  [Views](https://github.com/Satender1695/Android-Training/wiki/views)
 *  [Drawables](https://github.com/Satender1695/Android-Training/wiki/drawables)
 *  [Assignments](https://github.com/Satender1695/Android-Training/wiki/UI-assignments)
-*  [Adapter Views]https://github.com/Satender1695/Android-Training/wiki/adapter-views)
+*  [Adapter Views](`https://github.com/Satender1695/Android-Training/wiki/adapter-views)
 *  [Toasts](https://developer.android.com/guide/topics/ui/notifiers/toasts.html)
 *  [Snackbar](https://developer.android.com/training/snackbar/showing.html)
 
 ## ACTIVITY
 *  [Lifecycle](https://developer.android.com/guide/components/activities/activity-lifecycle.html)
-*  [Start another activity](http://git.finoit.com/Android/Android-Training/wikis/start-another-activity)
-*  [Assignment](http://git.finoit.com/Android/Android-Training/wikis/activity-assignment)
-*  [Action Bar](http://git.finoit.com/Android/Android-Training/wikis/action-bar)
+*  [Start another activity](https://github.com/Satender1695/Android-Training/wiki/start-another-activity)
+*  [Assignment](https://github.com/Satender1695/Android-Training/wiki/activity-assignment)
+*  [Action Bar](https://github.com/Satender1695/Android-Training/wiki/action-bar)
 *  [Toolbar over Action Bar](http://www.codexpedia.com/android/android-actionbar-vs-toolbar/)
 
 ## MULTI PANE LAYOUTS
-*  [Fragments](http://git.finoit.com/Android/Android-Training/wikis/fragments)
-*  [View Pager](http://git.finoit.com/Android/Android-Training/wikis/view-pager)
-*  [Navigation Drawer](http://git.finoit.com/Android/Android-Training/wikis/navigation-drawer)
+*  [Fragments](https://github.com/Satender1695/Android-Training/wiki/fragments)
+*  [View Pager](https://github.com/Satender1695/Android-Training/wiki/view-pager)
+*  [Navigation Drawer](https://github.com/Satender1695/Android-Training/wiki/navigation-drawer)
 
 ## CUSTOM VIEWS
 *  [OverView] (http://git.finoit.com/Android/Android-Training/wikis/custom-views)

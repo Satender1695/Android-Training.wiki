@@ -15,7 +15,7 @@
 *  [Project structure](https://github.com/Satender1695/Android-Training/wiki/project-structure)
 *  [Understanding of units- DP, SP, densities](https://www.captechconsulting.com/blogs/understanding-density-independence-in-android)
 *  [Application Fundamentals](https://github.com/Satender1695/Android-Training/wiki/application-fundamentals)
-*  [Start a activity] (https://github.com/Satender1695/Android-Training/wiki/start-a-activity)
+*  [Start a activity](https://github.com/Satender1695/Android-Training/wiki/start-a-activity)
 
 ## UI ELEMENTS
 *  [Common view attributes] (http://git.finoit.com/Android/Android-Training/wikis/comman-view-attrs)

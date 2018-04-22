@@ -11,8 +11,7 @@
 -   Fragment transaction
 -   Managing back stack
 
-## [Assignment] (https://github.com/Satender1695/Android-Training/wiki/fragments-assignment)
+## [Assignment](https://github.com/Satender1695/Android-Training/wiki/fragments-assignment)
 
 [https://developer.android.com/guide/components/fragments.html](https://developer.android.com/guide/components/fragments.html)
-[http://www.vogella.com/tutorials/AndroidFragments/article.html]
-(http://www.vogella.com/tutorials/AndroidFragments/article.html)
+[http://www.vogella.com/tutorials/AndroidFragments/article.html](http://www.vogella.com/tutorials/AndroidFragments/article.html)

@@ -5,17 +5,17 @@
 
 ## INTRODUCTION
 *  [Basic intro about Android platform](https://developer.android.com/about/android.html)
-*  [Device dependencies](http://git.finoit.com/Android/Android-Training/wikis/device-dependencies)
+*  [Device dependencies](https://github.com/Satender1695/Android-Training/wiki/device-dependencies)
 *  [Tools and packages used for development](https://developer.android.com/studio/index.html)
-*  [Architecture](http://git.finoit.com/Android/Android-Training/wikis/architecture)
+*  [Architecture](https://github.com/Satender1695/Android-Training/wiki/architecture)
 *  [**What is APK?** Journey From Writing Raw Code To A Finished APK](https://codeburst.io/how-your-android-code-compiles-to-deliver-apk-package-file-9f180129c9bf)
-*  [We can build for](http://git.finoit.com/Android/Android-Training/wikis/we-can-build-for)
+*  [We can build for](https://github.com/Satender1695/Android-Training/wiki/we-can-build-for)
 
 ## APPLICATION DEVELOPMENT
-*  [Project structure](http://git.finoit.com/Android/Android-Training/wikis/project-structure)
+*  [Project structure](https://github.com/Satender1695/Android-Training/wiki/project-structure)
 *  [Understanding of units- DP, SP, densities](https://www.captechconsulting.com/blogs/understanding-density-independence-in-android)
-*  [Application Fundamentals](http://git.finoit.com/Android/Android-Training/wikis/application-fundamentals)
-*  [Start a activity] (http://git.finoit.com/Android/Android-Training/wikis/start-a-activity)
+*  [Application Fundamentals](https://github.com/Satender1695/Android-Training/wiki/application-fundamentals)
+*  [Start a activity] (https://github.com/Satender1695/Android-Training/wiki/start-a-activity)
 
 ## UI ELEMENTS
 *  [Common view attributes] (http://git.finoit.com/Android/Android-Training/wikis/comman-view-attrs)

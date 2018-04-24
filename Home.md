@@ -40,28 +40,28 @@
 *  [Navigation Drawer](https://github.com/Satender1695/Android-Training/wiki/navigation-drawer)
 
 ## CUSTOM VIEWS
-*  [OverView] (https://github.com/Satender1695/Android-Training/wiki/custom-views)
-*  [Assignment 1] (https://github.com/Satender1695/Android-Training/wiki/custom-view-assignment-1)
-*  [Assignment 2] (https://github.com/Satender1695/Android-Training/wiki/custom-view-assignment-2)
-*  [Count Down Timers] (https://developer.android.com/reference/android/os/CountDownTimer.html)
-*  [Assignment 3] (https://github.com/Satender1695/Android-Training/wiki/custom-view-assignment-3)
-*  [Assignment 4] (https://github.com/Satender1695/Android-Training/wiki/custom-view-assignment-4)
-*  [Assignment 5] (https://github.com/Satender1695/Android-Training/wiki/custom-view-assignment-5)
-*  [Touch Handling] (https://github.com/Satender1695/Android-Training/wiki/touch-handling)
-*  [Assignment 6] (https://github.com/Satender1695/Android-Training/wiki/custom-view-assignment-6)
+*  [OverView](https://github.com/Satender1695/Android-Training/wiki/custom-views)
+*  [Assignment 1](https://github.com/Satender1695/Android-Training/wiki/custom-view-assignment-1)
+*  [Assignment 2](https://github.com/Satender1695/Android-Training/wiki/custom-view-assignment-2)
+*  [Count Down Timers](https://developer.android.com/reference/android/os/CountDownTimer.html)
+*  [Assignment 3](https://github.com/Satender1695/Android-Training/wiki/custom-view-assignment-3)
+*  [Assignment 4](https://github.com/Satender1695/Android-Training/wiki/custom-view-assignment-4)
+*  [Assignment 5](https://github.com/Satender1695/Android-Training/wiki/custom-view-assignment-5)
+*  [Touch Handling](https://github.com/Satender1695/Android-Training/wiki/touch-handling)
+*  [Assignment 6](https://github.com/Satender1695/Android-Training/wiki/custom-view-assignment-6)
 
-## [Dialogs] (https://developer.android.com/guide/topics/ui/dialogs.html)
+## [Dialogs](https://developer.android.com/guide/topics/ui/dialogs.html)
 *  [Alert dialog](https://developer.android.com/guide/topics/ui/dialogs.html#AlertDialog)
 *  [Date picker dialog](https://developer.android.com/guide/topics/ui/controls/pickers.html#DatePicker)
 *  [Time picker dialog](https://developer.android.com/guide/topics/ui/controls/pickers.html#TimePicker)
 *  [Pop up](https://developer.android.com/reference/android/widget/PopupWindow.html)
 
-## [ASYNC TASK (Basic overview only, deep study later)] (http://www.vogella.com/tutorials/AndroidBackgroundProcessing/article.html)
+## [ASYNC TASK (Basic overview only, deep study later](http://www.vogella.com/tutorials/AndroidBackgroundProcessing/article.html)
 
 ## DATA STORAGE
-*  [Shared Preferences] (https://github.com/Satender1695/Android-Training/wiki/share-preferences)
-*  [File Storage] (https://github.com/Satender1695/Android-Training/wiki/file-storage)
-*  [Database] (https://github.com/Satender1695/Android-Training/wiki/database)
+*  [Shared Preferences](https://github.com/Satender1695/Android-Training/wiki/share-preferences)
+*  [File Storage](https://github.com/Satender1695/Android-Training/wiki/file-storage)
+*  [Database](https://github.com/Satender1695/Android-Training/wiki/database)
 
 ## Multi Threading
 *  [Threads] (https://developer.android.com/guide/components/processes-and-threads.html)
@@ -70,15 +70,15 @@
 *  [Assignment] (https://github.com/Satender1695/Android-Training/wiki/threading-assignment)
 
 ## Using 3rd Party Libraries
-*  [How to use?] (https://github.com/Satender1695/Android-Training/wiki/using-libraries)
-*  [Assignment 1] (https://github.com/Satender1695/Android-Training/wiki/using-libraries-assignment-1)
-*  [Assignment 2] (https://github.com/Satender1695/Android-Training/wiki/using-libraries-assignment-2)
+*  [How to use?](https://github.com/Satender1695/Android-Training/wiki/using-libraries)
+*  [Assignment 1](https://github.com/Satender1695/Android-Training/wiki/using-libraries-assignment-1)
+*  [Assignment 2](https://github.com/Satender1695/Android-Training/wiki/using-libraries-assignment-2)
 
 ## Communication
-*  [Broadcast Receivers (communicating b/w components)] (https://github.com/Satender1695/Android-Training/wiki/broadcast-receivers)
-*  [Handlers (Thread switching)] (https://developer.android.com/reference/android/os/Handler.html)
-*  [Loopers (Thread switching)] (https://developer.android.com/develop/index.html)
-*  [Interfaces (communicating b/w java classes)] (http://tutorials.jenkov.com/java/interfaces.html)
+*  [Broadcast Receivers (communicating b/w components)](https://github.com/Satender1695/Android-Training/wiki/broadcast-receivers)
+*  [Handlers (Thread switching)](https://developer.android.com/reference/android/os/Handler.html)
+*  [Loopers (Thread switching)](https://developer.android.com/develop/index.html)
+*  [Interfaces (communicating b/w java classes)](http://tutorials.jenkov.com/java/interfaces.html)
 
 ## Google developer console
 *  How to create project
@@ -86,8 +86,8 @@
 *  [Link] (https://console.developers.google.com)
 
 ## Communicating with Server
-*  [Introducation] (https://github.com/Satender1695/Android-Training/wiki/communicating-with-server)
-*  [Assignment 1] (https://github.com/Satender1695/Android-Training/wiki/communicating-with-server-assignment-1)
-*  [Assignment 2] (https://github.com/Satender1695/Android-Training/wiki/communicating-with-server-assignment-2)
+*  [Introduction](https://github.com/Satender1695/Android-Training/wiki/communicating-with-server)
+*  [Assignment 1](https://github.com/Satender1695/Android-Training/wiki/communicating-with-server-assignment-1)
+*  [Assignment 2](https://github.com/Satender1695/Android-Training/wiki/communicating-with-server-assignment-2)
 
 

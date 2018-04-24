@@ -1,6 +1,6 @@
 #  List View
 
-[Study from] (https://developer.android.com/guide/topics/ui/layout/listview.html)
+[Study from](https://developer.android.com/guide/topics/ui/layout/listview.html)
 
 ## Some Properties
     - setAdapter

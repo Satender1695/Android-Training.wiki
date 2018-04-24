@@ -1,10 +1,10 @@
 # SQLITE DATABASE
 
-- [Sqlite Open Helper] (https://www.androidhive.info/2011/11/android-sqlite-database-tutorial/)
+- [Sqlite Open Helper](https://www.androidhive.info/2011/11/android-sqlite-database-tutorial/)
 For code reference check Delhi-NCR-Metro code
-- [Content Providers] (https://developer.android.com/guide/topics/providers/content-provider-basics.html)
+- [Content Providers](https://developer.android.com/guide/topics/providers/content-provider-basics.html)
 For code reference check Two Way code
-- [Room persistence library] (https://developer.android.com/training/data-storage/room/index.html)
+- [Room persistence library](https://developer.android.com/training/data-storage/room/index.html)
 For code reference check Ultimate Control Bluetooth code
 
 Some common functions
@@ -22,8 +22,8 @@ Some common functions
 [http://www.vogella.com/tutorials/AndroidSQLite/article.html](http://www.vogella.com/tutorials/AndroidSQLite/article.html)
 
 # Assignment - Create one application with Maccabi-USA name, assets and demo apk file  for reference attached in zip
-## [Part - I] (https://github.com/Satender1695/Android-Training/wiki/database-assignment)
-## [Part - II] (https://github.com/Satender1695/Android-Training/wiki/database-assignment-part-2)
+## [Part - I](https://github.com/Satender1695/Android-Training/wiki/database-assignment)
+## [Part - II](https://github.com/Satender1695/Android-Training/wiki/database-assignment-part-2)
 
 NOTE :: Do this assignment by using all three techniques listed above
 

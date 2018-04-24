@@ -1,6 +1,6 @@
 #  Grid View
 
-[Study from] (https://developer.android.com/guide/topics/ui/layout/gridview.html)
+[Study from](https://developer.android.com/guide/topics/ui/layout/gridview.html)
 
 ## Some Properties
     - setAdapter

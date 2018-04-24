@@ -1,4 +1,4 @@
-# Assignment - Google autocomplete search [Link] (https://developers.google.com/places/web-service/query)
+# Assignment - Google autocomplete search [Link](https://developers.google.com/places/web-service/query)
 
 Create one project on google console enable api's related to auto complete, generate api key and use this url for searching 
 
@@ -20,7 +20,7 @@ If all condition satisfy move to second screen i.e. listing screen with data use
 ![search_listing](/uploads/497eee8eb38df27603140f7f329fc86c/search_listing.png)
 
 3. Detail Screen
-- Here user will hit another google api get place detail that user has clicked previously from [here] (https://maps.googleapis.com/maps/api/place/details/json?key=API_KEY&placeid=PLACE_ID)
+- Here user will hit another google api get place detail that user has clicked previously from [here](https://maps.googleapis.com/maps/api/place/details/json?key=API_KEY&placeid=PLACE_ID)
 - After getting detail from server show all details you get like website, phone, address, name , logo etc
 
 ![Screenshot_20180411-173954](/uploads/7eb34b849965c0d65b0ca7b3618d8149/Screenshot_20180411-173954.png)

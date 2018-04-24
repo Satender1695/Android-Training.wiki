@@ -64,10 +64,10 @@
 *  [Database](https://github.com/Satender1695/Android-Training/wiki/database)
 
 ## Multi Threading
-*  [Threads] (https://developer.android.com/guide/components/processes-and-threads.html)
-*  [Async Task] (https://github.com/Satender1695/Android-Training/wiki/async-task)
-*  [Services] (https://github.com/Satender1695/Android-Training/wiki/services)
-*  [Assignment] (https://github.com/Satender1695/Android-Training/wiki/threading-assignment)
+*  [Threads](https://developer.android.com/guide/components/processes-and-threads.html)
+*  [Async Task](https://github.com/Satender1695/Android-Training/wiki/async-task)
+*  [Services](https://github.com/Satender1695/Android-Training/wiki/services)
+*  [Assignment](https://github.com/Satender1695/Android-Training/wiki/threading-assignment)
 
 ## Using 3rd Party Libraries
 *  [How to use?](https://github.com/Satender1695/Android-Training/wiki/using-libraries)

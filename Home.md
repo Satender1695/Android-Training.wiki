@@ -83,7 +83,7 @@
 ## Google developer console
 *  How to create project
 *  Various API's & how to enable them
-*  [Link] (https://console.developers.google.com)
+*  [Link](https://console.developers.google.com)
 
 ## Communicating with Server
 *  [Introduction](https://github.com/Satender1695/Android-Training/wiki/communicating-with-server)

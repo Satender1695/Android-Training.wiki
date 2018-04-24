@@ -1,6 +1,6 @@
 #  Recycler View
 
-[Study from] (https://developer.android.com/guide/topics/ui/layout/recyclerview.html)
+[Study from](https://developer.android.com/guide/topics/ui/layout/recyclerview.html)
 
 ## Some Properties
     - setAdapter

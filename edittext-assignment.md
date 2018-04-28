@@ -4,4 +4,4 @@
 
 Also show the input values that user changes below them as shown in screenshot
 
-![edit_text_assignment_1](/uploads/1432b0a48a05f09119b7c0dec52bd380/edit_text_assignment_1.gif)
+![edit_text_assignment_1](https://github.com/Satender1695/Android-Training/blob/master/screenshots/edit_text_assignment_1.gif)

@@ -4,4 +4,4 @@
 
 When user changes seekbar progress circle will fill according to the seekbar progress
 
-![circle_seekbar_assignment](/uploads/0ac1b24ed695d5ca9a827c2c19c679c9/circle_seekbar_assignment.gif) 
+![circle_seekbar_assignment](https://github.com/Satender1695/Android-Training/blob/master/screenshots/circle_seekbar_assignment.gif) 

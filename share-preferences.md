@@ -17,4 +17,4 @@ Also there is two fields for password i.e. confirm password, so there must be pr
 
 After filling all the details when user presses on sign up button all the entered user details will be saved in to shared preferences and the screen will be dismissed. When user relaunch the app again then the form will be prefilled with last input the user has provided
 
-![Screenshot_20180410-140439](/uploads/008dbb481f48a7fd566f8fc8a6d3c49d/Screenshot_20180410-140439.png)
+![Screenshot_20180410-140439](https://github.com/Satender1695/Android-Training/blob/master/screenshots/Screenshot_20180410-140439.png)

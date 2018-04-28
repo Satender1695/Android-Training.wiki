@@ -27,5 +27,5 @@ Some common functions
 
 NOTE :: Do this assignment by using all three techniques listed above
 
-[database_assignment.tar.gz](/uploads/3e68183402e1357e271a389187fbe765/database_assignment.tar.gz)
+For reference use this -> https://github.com/Satender1695/Android-Training/tree/master/assets/database_assignment
 

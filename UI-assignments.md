@@ -23,5 +23,5 @@ NOTE :: For Vessel type spinner use following items Powerboat, Sailboat, Tugboat
 
 ![vessel_create_1](https://github.com/Satender1695/Android-Training/blob/master/screenshots/vessel_create_1.png)![vessel_create_2](https://github.com/Satender1695/Android-Training/blob/master/screenshots/vessel_create_2.png)
 
-Attached Zip [assets_ui_elements.tar.gz](/uploads/97bab4036c2cc777862d2ee3581a6ec0/assets_ui_elements.tar.gz)
+Attached assets [https://github.com/Satender1695/Android-Training/tree/master/assets/flight)
 

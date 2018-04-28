@@ -14,6 +14,6 @@ NOTE :: Do this assignment using all three methods threads, async task and servi
 - When parsing finished hide loader and show listing
 - Show only name and address as shown below
 
-![Screenshot_20180410-191538](https://github.com/Satender1695/Android-Training/blob/master/screenshots/Screenshot_20180409-191214.png/Screenshot_20180410-191538.png)
+![Screenshot_20180410-191538](https://github.com/Satender1695/Android-Training/blob/master/screenshots/Screenshot_20180410-191538.png)
 
 

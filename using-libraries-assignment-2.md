@@ -6,4 +6,4 @@ Assignment - Parse the following json file https://github.com/Satender1695/Andro
 
 After parsing put them in array and show the images linearly with header sticked at top names as category stored in the json
 
-![image_loading_header](/uploads/d012fd0c195625fee7778651ce462f63/image_loading_header.gif)
+![image_loading_header](https://github.com/Satender1695/Android-Training/blob/master/screenshots/image_loading_header.gif)

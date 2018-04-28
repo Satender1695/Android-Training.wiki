@@ -8,4 +8,4 @@
 
 NOTE :: Divide the screen in to 4 equal parts for 4 views
 
-![custon_shapes_assignment](/uploads/3f02cff7550ed66e9c4ec18f7b4400ca/custon_shapes_assignment.png)
+![custon_shapes_assignment](https://github.com/Satender1695/Android-Training/blob/master/screenshots/custon_shapes_assignment.png)

@@ -7,7 +7,8 @@
 
 - When user presses on plus button user will navigate to enter user detail screen, all the fields are mandatory to fill. Also user has to choose between employee or student if user chooses student then two more options will come up one is email and another is gender as shown below in screen shots. When users fills in all detail and save then user data will be sent to origin activity.
 
-![Screenshot_20180409-183419](https://github.com/Satender1695/Android-Training/blob/master/screenshots/Screenshot_20180409-183419.png)![Screenshot_20180409-183432](https://github.com/Satender1695/Android-Training/blob/master/screenshots/Screenshot_20180409-183432.png)
+![Screenshot_20180409-183419](https://github.com/Satender1695/Android-Training/blob/master/screenshots/Screenshot_20180409-183419.png)
+![Screenshot_20180409-183432](https://github.com/Satender1695/Android-Training/blob/master/screenshots/Screenshot_20180409-183432.png)
 
 - When user data received on listing one card will be created for employee or student as shown below. NOTE design for both student and employee is different, white oen for student and another one for employee.
 

@@ -4,6 +4,6 @@
 
 Note :: Attached image icon
 
-![image_view_assignment_1](/uploads/64a0cb8ef02c9d5934dc11ca1e11fdd2/image_view_assignment_1.png)
+![image_view_assignment_1](https://github.com/Satender1695/Android-Training/tree/master/screenshots/image_view_assignment_1.png)
 
 ![src_image](/uploads/9407262e43602077c53dccc2eedfd328/src_image.png)

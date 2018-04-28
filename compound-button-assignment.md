@@ -2,4 +2,4 @@
 
 ## Create one activity that shows switch, checkbox, radio button and radio group, with their states displayed at runtime when user select or unselect them.
 
-![compund_button_assignment](/uploads/917fc62350e4688b0c44b2d1fa9ed995/compund_button_assignment.png)
+![compund_button_assignment](https://github.com/Satender1695/Android-Training/tree/master/screenshots/compund_button_assignment.png)

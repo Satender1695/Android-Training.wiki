@@ -4,4 +4,4 @@
 
 Use this input data to fill and unfill the candle, suppose user enters 20 then in first 10 seconds candle will be filled and in next 10 seconds it will be unfilled
 
-![candle_assignment](/uploads/3ad234aec036a0d261dea01378f312aa/candle_assignment.gif) 
+![candle_assignment](https://github.com/Satender1695/Android-Training/blob/master/screenshots/candle_assignment.gif) 
